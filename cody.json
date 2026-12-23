@@ -1,0 +1,2494 @@
+{
+    "id": "6b2b303f85f5d61f5cb2adac",
+    "name": "WiegandGateway",
+    "device": "TPP2W(G3)",
+    "description": "",
+    "shortDescription": "",
+    "version": "0.1.19",
+    "runtime": "zephyr",
+    "featureFlags": [],
+    "featureFlagMap": {},
+    "skus": [],
+    "features": [
+        {
+            "id": "filenum",
+            "settings": {
+                "ID": "mxzielzfsly4fu41eyo"
+            }
+        },
+        {
+            "id": "fd",
+            "settings": {
+                "ID": "mxzielmbb41lqg3rebq",
+                "ENABLED": "1",
+                "FILES": "32",
+                "SECTORS": "100"
+            }
+        },
+        {
+            "id": "stg",
+            "settings": {
+                "ID": "mxzibgj8ustv0g99d2",
+                "ENABLED": "1",
+                "STG_DEBUG_PRINT": "0",
+                "STORAGE": "FLASH",
+                "STG_TIMESTAMP": "0",
+                "REDUNDANCY": "0",
+                "STG_MAX_NUM_SETTINGS": "0",
+                "STG_RAM_ARRAY_SIZE": "0",
+                "STG_MAX_SETTING_NAME_LEN": "0",
+                "STG_MAX_SETTING_VALUE_LEN": "0",
+                "SETTINGS": [
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxziekw8fzmy3t4e2j7",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "NETCP",
+                            "NAME": "Ethernet DHCP",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "float",
+                            "DATATYPE": "F",
+                            "MIN": 0,
+                            "MAX": 1,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "1"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxziel7dlxeieoa62i",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "NETIP",
+                            "NAME": "Ethernet IP",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 16,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "1.0.0.1"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzielkruteqrccixkb",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "NETNM",
+                            "NAME": "Ethernet Netmask",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 16,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "255.255.255.0"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxziely64htipf59g4y",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "NETGW",
+                            "NAME": "Ethernet Gateway",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 16,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "1.0.0.1"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzig77bnl5n7bgxm98",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQTTI",
+                            "NAME": "MQTT Client ID",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 50,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "Client_ID_1"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzig7lmhfrj4fht6qo",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQTTU",
+                            "NAME": "MQTT Username",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 50,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "MQTT_Name_1"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzig82sz7rh9e5epn",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQTPW",
+                            "NAME": "MQTT Password",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 100,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "Password"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzig8lrh9faffbi46t",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQTTH",
+                            "NAME": "MQTT Server Host Address/IP",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 100,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "1.0.0.1"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzig9bonko9vvd8ywk",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQTSP",
+                            "NAME": "MQTT Server Port",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 5,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "1883"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzigay0hxashcqpmxm",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQTTLS",
+                            "NAME": "MQTT TLS",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "float",
+                            "DATATYPE": "F",
+                            "MIN": 0,
+                            "MAX": 1,
+                            "INITIALIZE": "A",
+                            "DEFAULT": "0"
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzigot2wlggmdbiroq",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQTCF",
+                            "NAME": "MQTT TLS Certificate File Path",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 64,
+                            "INITIALIZE": "A",
+                            "DEFAULT": ""
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzigp7e2vethr1sexa",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQTCCF",
+                            "NAME": "MQTT Client Certificate File Path",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": 64,
+                            "INITIALIZE": "A",
+                            "DEFAULT": ""
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzijdk3ugtfdcrphtf",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQDT",
+                            "NAME": "MQTT Door Open Topic",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": "",
+                            "INITIALIZE": "A",
+                            "DEFAULT": ""
+                        }
+                    },
+                    {
+                        "id": "stg_setting",
+                        "settings": {
+                            "ID": "mxzikgicrnxwh1vs6po",
+                            "GENERAL": "",
+                            "ADVANCED": "",
+                            "SETTINGID": "MQWT",
+                            "NAME": "MQTT Wiegand Publish Topic",
+                            "STORAGE": "E",
+                            "SETTINGTYPE": "string",
+                            "DATATYPE": "S",
+                            "MIN": "",
+                            "MAX": "",
+                            "INITIALIZE": "A",
+                            "DEFAULT": ""
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "tbl",
+            "settings": {
+                "ID": "mxzibgj9ah7a8kf0l44",
+                "ENABLED": "1",
+                "TBL_DEBUG_PRINT": "0",
+                "WEBENABLED": "1",
+                "TABLES": [
+                    {
+                        "id": "tbl_table",
+                        "settings": {
+                            "ID": "mxzifpbyz2wzq8l55fa",
+                            "NAME": "MQTT_OUTBOX",
+                            "COMMENT": "MQTT messages published at QoS 1 or 2, kept until the broker acknowledges them: sent when the device connects, again after a reconnection. Cleared on boot.",
+                            "IN_MEMORY": "0",
+                            "MAXRECORDS": 100,
+                            "STRUCT": "L",
+                            "KEYFIELDS": "0",
+                            "FIELDS": [
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzifpbyaq2omx3h9p7",
+                                        "NAME": "timestamp",
+                                        "DISPLAY_NAME": "",
+                                        "FIELDTYPE": "E",
+                                        "P1": "0",
+                                        "P2": "2147483647",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                },
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzifpbyrb2686pr7co",
+                                        "NAME": "msg_id",
+                                        "DISPLAY_NAME": "Packet ID",
+                                        "FIELDTYPE": "F",
+                                        "P1": "0",
+                                        "P2": "65535",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                },
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzifpbyyj1qgfxedn",
+                                        "NAME": "qos",
+                                        "DISPLAY_NAME": "QoS",
+                                        "FIELDTYPE": "F",
+                                        "P1": "0",
+                                        "P2": "2",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                },
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzifpbyzrmf3e7zal",
+                                        "NAME": "topic",
+                                        "DISPLAY_NAME": "",
+                                        "FIELDTYPE": "S",
+                                        "P1": "0",
+                                        "P2": "64",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                },
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzifpbyquhq57ucso",
+                                        "NAME": "payload",
+                                        "DISPLAY_NAME": "Payload File",
+                                        "FIELDTYPE": "S",
+                                        "P1": "0",
+                                        "P2": "32",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                }
+                            ],
+                            "IN_MEMORY_TABLE": "[]",
+                            "INDEXFIELD": "",
+                            "STORAGE_PATH": "/lfs"
+                        }
+                    },
+                    {
+                        "id": "tbl_table",
+                        "settings": {
+                            "ID": "mxzimbri2m2f3qo348x",
+                            "NAME": "LOG",
+                            "COMMENT": "",
+                            "IN_MEMORY": "0",
+                            "MAXRECORDS": 200,
+                            "STRUCT": "L",
+                            "KEYFIELDS": "0",
+                            "FIELDS": [
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzitc54llundaj5ind",
+                                        "NAME": "timestamp",
+                                        "DISPLAY_NAME": "",
+                                        "FIELDTYPE": "E",
+                                        "P1": "0",
+                                        "P2": "2147483647",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                },
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzitc54u99advyecs",
+                                        "NAME": "value",
+                                        "DISPLAY_NAME": "",
+                                        "FIELDTYPE": "S",
+                                        "P1": "0",
+                                        "P2": "122",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                }
+                            ],
+                            "IN_MEMORY_TABLE": "[]",
+                            "INDEXFIELD": "",
+                            "STORAGE_PATH": "/lfs"
+                        }
+                    },
+                    {
+                        "id": "tbl_table",
+                        "settings": {
+                            "ID": "mxzimdwxg5yc73j7ga9",
+                            "NAME": "ACCESS",
+                            "COMMENT": "Card Scans",
+                            "IN_MEMORY": "0",
+                            "MAXRECORDS": 1000,
+                            "STRUCT": "T",
+                            "KEYFIELDS": "0",
+                            "FIELDS": [
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzimp70bhb86t9gl2l",
+                                        "NAME": "TS",
+                                        "DISPLAY_NAME": "Timestamp",
+                                        "FIELDTYPE": "E",
+                                        "P1": "0",
+                                        "P2": "2147483647",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                },
+                                {
+                                    "id": "tbl_field",
+                                    "settings": {
+                                        "ID": "mxzin08q84f6wbopurb",
+                                        "NAME": "CARD",
+                                        "DISPLAY_NAME": "",
+                                        "FIELDTYPE": "S",
+                                        "P1": "0",
+                                        "P2": "50",
+                                        "DEFAULT": "",
+                                        "ENUMS": []
+                                    }
+                                }
+                            ],
+                            "IN_MEMORY_TABLE": "[]",
+                            "INDEXFIELD": "",
+                            "STORAGE_PATH": "/lfs"
+                        }
+                    }
+                ],
+                "STORAGE_PATH": "/lfs"
+            }
+        },
+        {
+            "id": "sock",
+            "settings": {
+                "ID": "mxzibgpheoom29k8vx8"
+            }
+        },
+        {
+            "id": "general",
+            "settings": {
+                "ID": "mxzibe16jncneje6fs",
+                "GENERAL": "",
+                "ADVANCED": "",
+                "DEVICE_NAME": "Device_Name_1",
+                "FIRMWAREVERSION": "1.0.0",
+                "TIMEZONE": "0",
+                "DST": "0",
+                "LATITUDE": "0",
+                "LONGITUDE": "0",
+                "LOGGING": "sys.debugprint",
+                "LOG_CONTROL": "0",
+                "LOG_DEBUG_MODULES": "all",
+                "PRJ_CONF": ""
+            }
+        },
+        {
+            "id": "net",
+            "settings": {
+                "ID": "mxzibe16ndt3rna2d5",
+                "ENABLED": "1",
+                "DHCP": "1",
+                "IP": "1.0.0.1",
+                "NM": "255.255.255.0",
+                "GI": "1.0.0.1"
+            }
+        },
+        {
+            "id": "time",
+            "settings": {
+                "ID": "mxzibgpiy15tmu6ovy"
+            }
+        },
+        {
+            "id": "datetime",
+            "settings": {
+                "ID": "mxzibgpixkkzgqxhjp"
+            }
+        },
+        {
+            "id": "kp",
+            "settings": {
+                "ID": "mxzj3z73n31f3j9ws1h"
+            }
+        },
+        {
+            "id": "peripheral_wiring",
+            "settings": {
+                "ID": "mxzibgjzoe12djk3x4",
+                "ENABLED": "1",
+                "LAYOUT_DATA": "[]",
+                "CUSTOM_SHAPES": "[]",
+                "CUSTOM_GROUPS": "[]"
+            }
+        },
+        {
+            "id": "boardsetting",
+            "settings": {
+                "ID": "mxzibe16rlfwuyuai1j",
+                "POE": "0",
+                "5VDIRECT": "0",
+                "WIFIANTENNA": "0",
+                "GPRSANTENNA": "0",
+                "TPB": "true",
+                "VPK": "1",
+                "DIN": "1",
+                "POWERADAPTER": "apr-p0008",
+                "ASM": "asm+rp",
+                "NOTES": "",
+                "TIBBIT_STASH": ""
+            }
+        },
+        {
+            "id": "global_vars",
+            "settings": {
+                "ID": "mxzibe16babj2ffu0qg",
+                "INTERVAL": "1",
+                "DEBUG_PRINT": "0",
+                "VARS": [
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzio5oyu8sm4lyqjte",
+                            "VARNAME": "curTime",
+                            "DATATYPE": "datetime",
+                            "NAME": "",
+                            "FEATURE": "",
+                            "FEATURE_SETTING": "",
+                            "MINIMUM": "",
+                            "MAXIMUM": "",
+                            "DEFAULT": "0",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxziunl9daj3fc3kujn",
+                            "VARNAME": "openTime",
+                            "DATATYPE": "float",
+                            "NAME": "",
+                            "FEATURE": "",
+                            "FEATURE_SETTING": "",
+                            "MINIMUM": "",
+                            "MAXIMUM": "",
+                            "DEFAULT": "0",
+                            "POLL_INTERVAL": ""
+                        }
+                    }
+                ],
+                "AUTOVARS": [
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzicx0r7l10dhlamj5",
+                            "VARNAME": "door1",
+                            "DATATYPE": "boolean",
+                            "NAME": "Tibbit 03_1",
+                            "FEATURE": "mxzicwtgvwzazg2qlss",
+                            "FEATURE_SETTING": "L1NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzicx0s37ynr0k57wg",
+                            "VARNAME": "door2",
+                            "DATATYPE": "boolean",
+                            "NAME": "Tibbit 03_1",
+                            "FEATURE": "mxzicwtgvwzazg2qlss",
+                            "FEATURE_SETTING": "L2NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzidfkifzz4dzt0na6",
+                            "VARNAME": "doorsensor1",
+                            "DATATYPE": "boolean",
+                            "NAME": "Tibbit 54",
+                            "FEATURE": "mxzidf8egvdnojyunnu",
+                            "FEATURE_SETTING": "L1NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzidfkisoygzqe1yuh",
+                            "VARNAME": "doorsensor2",
+                            "DATATYPE": "boolean",
+                            "NAME": "Tibbit 54",
+                            "FEATURE": "mxzidf8egvdnojyunnu",
+                            "FEATURE_SETTING": "L2NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzidfkirakvvtprm5j",
+                            "VARNAME": "T54_S7_L3",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxzidf8egvdnojyunnu",
+                            "FEATURE_SETTING": "L3NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzidfkiilwet8vn5dt",
+                            "VARNAME": "T54_S7_L4",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxzidf8egvdnojyunnu",
+                            "FEATURE_SETTING": "L4NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxziel7k0vebzz4t1daj",
+                            "VARNAME": "NETCP",
+                            "DATATYPE": "float",
+                            "NAME": "Ethernet DHCP",
+                            "FEATURE": "mxziekw8fzmy3t4e2j7",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzielmcsqdi59xvi9",
+                            "VARNAME": "NETIP",
+                            "DATATYPE": "string",
+                            "NAME": "Ethernet IP",
+                            "FEATURE": "mxziel7dlxeieoa62i",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 16,
+                            "DEFAULT": "1.0.0.1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzielmcoxw037v0hqb",
+                            "VARNAME": "NETNM",
+                            "DATATYPE": "string",
+                            "NAME": "Ethernet Netmask",
+                            "FEATURE": "mxzielkruteqrccixkb",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 16,
+                            "DEFAULT": "255.255.255.0",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzielzgtks30phxx4",
+                            "VARNAME": "NETGW",
+                            "DATATYPE": "string",
+                            "NAME": "Ethernet Gateway",
+                            "FEATURE": "mxziely64htipf59g4y",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 16,
+                            "DEFAULT": "1.0.0.1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzig7gs2p339xw1ipw",
+                            "VARNAME": "MQTTI",
+                            "DATATYPE": "string",
+                            "NAME": "MQTT Client ID",
+                            "FEATURE": "mxzig77bnl5n7bgxm98",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 50,
+                            "DEFAULT": "Client_ID_1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzig7uitf2houfy7h",
+                            "VARNAME": "MQTTU",
+                            "DATATYPE": "string",
+                            "NAME": "MQTT Username",
+                            "FEATURE": "mxzig7lmhfrj4fht6qo",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 50,
+                            "DEFAULT": "MQTT_Name_1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzig88dfzurehey89",
+                            "VARNAME": "MQTPW",
+                            "DATATYPE": "string",
+                            "NAME": "MQTT Password",
+                            "FEATURE": "mxzig82sz7rh9e5epn",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 100,
+                            "DEFAULT": "Password",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzig8nfz8cw7m115ib",
+                            "VARNAME": "MQTTH",
+                            "DATATYPE": "string",
+                            "NAME": "MQTT Server Host Address/IP",
+                            "FEATURE": "mxzig8lrh9faffbi46t",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 100,
+                            "DEFAULT": "1.0.0.1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzig9dz8ufydfkuz8f",
+                            "VARNAME": "MQTSP",
+                            "DATATYPE": "string",
+                            "NAME": "MQTT Server Port",
+                            "FEATURE": "mxzig9bonko9vvd8ywk",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 5,
+                            "DEFAULT": "1883",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzigbbzj6in47889f7",
+                            "VARNAME": "MQTTLS",
+                            "DATATYPE": "float",
+                            "NAME": "MQTT TLS",
+                            "FEATURE": "mxzigay0hxashcqpmxm",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "0",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzigouvvrt4cuzqt2p",
+                            "VARNAME": "MQTCF",
+                            "DATATYPE": "string",
+                            "NAME": "MQTT TLS Certificate File Path",
+                            "FEATURE": "mxzigot2wlggmdbiroq",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 64,
+                            "DEFAULT": "",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzigple4xa9pgo0hyk",
+                            "VARNAME": "MQTCCF",
+                            "DATATYPE": "string",
+                            "NAME": "MQTT Client Certificate File Path",
+                            "FEATURE": "mxzigp7e2vethr1sexa",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": 64,
+                            "DEFAULT": "",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzijdo6xjgm4h2odxc",
+                            "VARNAME": "MQDT",
+                            "DATATYPE": "string",
+                            "NAME": "Setting",
+                            "FEATURE": "mxzijdk3ugtfdcrphtf",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": "80",
+                            "DEFAULT": "",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxzikgmn78oqq9fxj6q",
+                            "VARNAME": "MQWT",
+                            "DATATYPE": "string",
+                            "NAME": "Setting",
+                            "FEATURE": "mxzikgicrnxwh1vs6po",
+                            "FEATURE_SETTING": "SETTINGID",
+                            "MINIMUM": "0",
+                            "MAXIMUM": "80",
+                            "DEFAULT": "",
+                            "POLL_INTERVAL": ""
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "dns",
+            "settings": {
+                "ID": "mxzibgj9y4i416s0aj",
+                "ENABLED": "1",
+                "SERVER1": "8.8.8.8",
+                "SERVER2": "",
+                "DNS_TIMEOUT": "5000",
+                "DNS_DEBUG_PRINT": "0"
+            }
+        },
+        {
+            "id": "sntp",
+            "settings": {
+                "ID": "mxzibgj9w02yh3f2v4",
+                "ENABLED": "1",
+                "DEBUGPRINT": "0",
+                "SNTP_SERVER": "216.239.35.0"
+            }
+        },
+        {
+            "id": "mbedtls",
+            "settings": {
+                "ID": "mxzibgj9fbo81rgkxh",
+                "ENABLED": "1",
+                "DEBUG": "0",
+                "CONFIGS": "# Suggested for httpbin.org:443 (suite: ECDHE-ECDSA-AES128-GCM-SHA256)\nCONFIG_MBEDTLS=y\nCONFIG_MBEDTLS_BUILTIN=y\nCONFIG_MBEDTLS_ENABLE_HEAP=y\nCONFIG_MBEDTLS_CIPHER_AES_ENABLED=y\nCONFIG_MBEDTLS_CIPHER_GCM_ENABLED=y\nCONFIG_MBEDTLS_ECDH_C=y\nCONFIG_MBEDTLS_ECDSA_C=y\nCONFIG_MBEDTLS_ECP_C=y\nCONFIG_MBEDTLS_ECP_DP_SECP256R1_ENABLED=y\nCONFIG_MBEDTLS_ECP_DP_SECP384R1_ENABLED=y\nCONFIG_MBEDTLS_KEY_EXCHANGE_ECDHE_ECDSA_ENABLED=y\nCONFIG_MBEDTLS_PEM_CERTIFICATE_FORMAT=y\nCONFIG_MBEDTLS_PKCS1_V15=y\nCONFIG_MBEDTLS_SERVER_NAME_INDICATION=y\nCONFIG_MBEDTLS_SHA256=y\nCONFIG_MBEDTLS_SHA384=y\nCONFIG_MBEDTLS_TLS_VERSION_1_2=y\nCONFIG_MBEDTLS_KEY_EXCHANGE_ECDHE_RSA_ENABLED=y\nCONFIG_MBEDTLS_RSA_C=y\n# handshake needs >= 3485; server ignores MFL, so a response bigger than this can arrive as a record up to 16384. Use 16384 unless responses are known to be small\nCONFIG_MBEDTLS_SSL_MAX_CONTENT_LEN=8192\nCONFIG_MBEDTLS_HEAP_SIZE=32768\nCONFIG_MBEDTLS_SSL_IN_CONTENT_LEN=8192\nCONFIG_MBEDTLS_SSL_OUT_CONTENT_LEN=2048\n"
+            }
+        },
+        {
+            "id": "mqtt_lib",
+            "settings": {
+                "ID": "mxzifpbxa5c1oxo3z6r"
+            }
+        },
+        {
+            "id": "mqtt",
+            "settings": {
+                "ID": "mxzibgj9nj8vcs1uip",
+                "GENERAL": "",
+                "CERTIFICATE": "",
+                "ENABLED": "1",
+                "MQTT_APP_CLIENT_ID": "Client_ID_1",
+                "MQTT_NAME": "MQTT_Name_1",
+                "MQTT_PASSWORD": "Password",
+                "MQTT_SERVER_HOST": "1.0.0.1",
+                "MQTT_DESTINATION_PORT": "1883",
+                "MQTT_TLS": "0",
+                "MQTT_KEEPALIVE_INTERVAL": "60",
+                "MQTT_DEBUG_PRINT": "1",
+                "CERTIFICATEFILE": "",
+                "CLIENT_CERTIFICATE_PATH": "",
+                "TOPICS": [
+                    {
+                        "id": "mqtt_topic",
+                        "settings": {
+                            "ID": "mxzigh022oa6yvc32oc",
+                            "TOPIC_NAME": "{{$mxzijdo6xjgm4h2odxc}}",
+                            "NAME": "Door Open Topic",
+                            "QOS": "QOS_AT_MOST_ONCE"
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "httpserver",
+            "settings": {
+                "ID": "mxzibgj9eqy54cuhn6o",
+                "GENERAL": "",
+                "ADVANCED": "",
+                "ENABLED": "1",
+                "PORT": "80",
+                "SOCKETS": "3",
+                "TXBUF": "10",
+                "RXBUF": "10",
+                "VARBUF": "1",
+                "ENDPOINTS": [],
+                "WEBSOCKETS": [],
+                "DEBUG_PRINT": "0",
+                "TLS_ENABLED": "0",
+                "CERTIFICATEFILE": ""
+            }
+        },
+        {
+            "id": "tibbit_08",
+            "settings": {
+                "ID": "mxziblckw5qtwhdili",
+                "SOCKET": "1",
+                "TIBBIT": "08",
+                "PLATFORM": "",
+                "NAME": "T08_S1",
+                "MODE": "PL_SER_MODE_WIEGAND",
+                "TXBUF": "1",
+                "RXBUF": "1"
+            }
+        },
+        {
+            "id": "stgcmd_lib",
+            "settings": {
+                "ID": "mxzie48afw3s5ba33jn"
+            }
+        },
+        {
+            "id": "flash_devices",
+            "settings": {
+                "ID": "mxzibgeu10b12mgrqohc",
+                "FLASH_DEVICES": [
+                    {
+                        "id": "flash_device",
+                        "settings": {
+                            "ID": "mxzibgeuf4gthltph3w",
+                            "NAME": "flash0",
+                            "BUILTIN": "1",
+                            "BUILTINID": "flash0",
+                            "LINKED_FEATURE": "",
+                            "FLASH_DEVICE_NAME": "flash0",
+                            "LABEL": "",
+                            "PATH": "",
+                            "PARTITIONS": [
+                                {
+                                    "id": "flash_partition",
+                                    "settings": {
+                                        "ID": "mxzibgeuel5qo6fp9a",
+                                        "NAME": "boot_partition",
+                                        "ADDRESS": "8200",
+                                        "SIZE": "457728",
+                                        "LABEL": "boot_partition",
+                                        "MOUNT_POINT": ""
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "flash_device",
+                        "settings": {
+                            "ID": "mxzibgeu3kygw7ek3oy",
+                            "NAME": "at45db321e",
+                            "BUILTIN": "1",
+                            "BUILTINID": "at45db321e",
+                            "LINKED_FEATURE": "",
+                            "FLASH_DEVICE_NAME": "at45db321e",
+                            "LABEL": "",
+                            "PATH": "",
+                            "PARTITIONS": [
+                                {
+                                    "id": "flash_partition",
+                                    "settings": {
+                                        "ID": "mxzibgeusdqwiyot17",
+                                        "NAME": "storage_partition",
+                                        "ADDRESS": "0",
+                                        "SIZE": "1048576",
+                                        "LABEL": "storage_partition",
+                                        "MOUNT_POINT": "/lfs"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "log",
+            "settings": {
+                "ID": "mxzibgj89d7fgzgjv75",
+                "ENABLED": "1"
+            }
+        },
+        {
+            "id": "web_dashboard",
+            "settings": {
+                "ID": "mxzibgj9y5bkjadggvk",
+                "GENERAL": "",
+                "SETTINGS": "",
+                "ADVANCED": "",
+                "CUSTOM_PAGES": "",
+                "ENABLED": "1",
+                "TABLESENABLED": "1",
+                "SETTINGSENABLED": "1",
+                "WIDGETENABLED": "1",
+                "INTERVAL": "1",
+                "DASHBOARD_TITLE": "Device Console",
+                "GROUPS": [
+                    {
+                        "id": "luis_group",
+                        "settings": {
+                            "ID": "mxzibgj96gajlhmvgw5",
+                            "GROUPID": "group3",
+                            "NAME": "General",
+                            "SETTINGS": [
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzies5tqic8erakm3a",
+                                        "SETTINGID": "mxziekw8fzmy3t4e2j7",
+                                        "NAME": "Ethernet DHCP",
+                                        "CONTROL": "STATIC",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzietq1f630vyt984",
+                                                    "LABEL": "Disabled",
+                                                    "VALUE": "0"
+                                                }
+                                            },
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzietq1quq8tdl41b",
+                                                    "LABEL": "Enabled",
+                                                    "VALUE": "1"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzievtt5ojaouv99ax",
+                                        "SETTINGID": "mxziel7dlxeieoa62i",
+                                        "NAME": "Ethernet IP",
+                                        "CONTROL": "IPCTRL",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzievttuqsimiyno3",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzieyi3riold3mgxt",
+                                        "SETTINGID": "mxzielkruteqrccixkb",
+                                        "NAME": "Ethernet Netmask",
+                                        "CONTROL": "IPCTRL",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzieyi3ypsqy9jmip9",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzif0y54ffxumrvw3r",
+                                        "SETTINGID": "mxziely64htipf59g4y",
+                                        "NAME": "Ethernet Gateway",
+                                        "CONTROL": "IPCTRL",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzif0y5dvqdc47giqu",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "luis_group",
+                        "settings": {
+                            "ID": "mxzihbp6ttnns5lbjtm",
+                            "GROUPID": "webgroup1",
+                            "NAME": "MQTT",
+                            "SETTINGS": [
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzihfoncrc2ji12k1b",
+                                        "SETTINGID": "mxzig8lrh9faffbi46t",
+                                        "NAME": "MQTT Server Host Address/IP",
+                                        "CONTROL": "EDIT",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzihfonfe1nqq0dry",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzihmj2wgv2cm2dgd",
+                                        "SETTINGID": "mxzig9bonko9vvd8ywk",
+                                        "NAME": "MQTT Server Port",
+                                        "CONTROL": "EDIT",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzihmj2ez4mvfd5r4n",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzii2jha9olml927rr",
+                                        "SETTINGID": "mxzig77bnl5n7bgxm98",
+                                        "NAME": "MQTT Client ID",
+                                        "CONTROL": "EDIT",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzii2jhir31kojbz5",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzii711bolxjjso7z",
+                                        "SETTINGID": "mxzig7lmhfrj4fht6qo",
+                                        "NAME": "MQTT Username",
+                                        "CONTROL": "EDIT",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzii711k6cctlbkd9o",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxziiajimf8tqkfzloi",
+                                        "SETTINGID": "mxzig82sz7rh9e5epn",
+                                        "NAME": "MQTT Password",
+                                        "CONTROL": "PASSWORD",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxziiajixwtjb6kvmhe",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxziiefonkgbyjh286",
+                                        "SETTINGID": "mxzigay0hxashcqpmxm",
+                                        "NAME": "MQTT TLS",
+                                        "CONTROL": "STATIC",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxziilidqxq433vshw",
+                                                    "LABEL": "Disabled",
+                                                    "VALUE": "0"
+                                                }
+                                            },
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxziilidq8rj75upig",
+                                                    "LABEL": "Enabled",
+                                                    "VALUE": "1"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxziingng0rlroqzson",
+                                        "SETTINGID": "mxzigot2wlggmdbiroq",
+                                        "NAME": "MQTT TLS Certificate File Path",
+                                        "CONTROL": "FILE",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxziingno1xoao78akq",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxziis8gbhzlx17xl26",
+                                        "SETTINGID": "mxzigp7e2vethr1sexa",
+                                        "NAME": "MQTT Client Certificate File Path",
+                                        "CONTROL": "FILE",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxziis8ggszwxje6z4q",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzik7lyepeomokn6tu",
+                                        "SETTINGID": "mxzijdk3ugtfdcrphtf",
+                                        "NAME": "MQTT Door Open Topic",
+                                        "CONTROL": "EDIT",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzik7ly3kg032r77bi",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                },
+                                {
+                                    "id": "luis_item",
+                                    "settings": {
+                                        "ID": "mxzj7v1kt8koi3fnog",
+                                        "SETTINGID": "mxzikgicrnxwh1vs6po",
+                                        "NAME": "MQTT Wiegand Publish Topic",
+                                        "CONTROL": "EDIT",
+                                        "OPTIONS": [
+                                            {
+                                                "id": "luis_item_option",
+                                                "settings": {
+                                                    "ID": "mxzj7v1k5f6hk5uxfki",
+                                                    "LABEL": "OPTION_LABEL",
+                                                    "VALUE": "0"
+                                                }
+                                            }
+                                        ],
+                                        "FILEDIR": "/lfs",
+                                        "FILEACCEPT": "",
+                                        "VALIDATION": "",
+                                        "STATUS": "",
+                                        "READONLY": "0"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "WIDGETS": [],
+                "WIDGET_GROUPS": [
+                    {
+                        "id": "widget_group",
+                        "settings": {
+                            "ID": "mxzibgj92v081g4kl5p",
+                            "GROUPID": "group2",
+                            "NAME": "Group",
+                            "WIDGETS": []
+                        }
+                    }
+                ],
+                "USER": "admin",
+                "PASSWORD": "",
+                "USER_REGULAR": "user",
+                "USER_PASSWORD": "",
+                "WEB_ADMIN_WIDGET_COLUMNS": "10",
+                "WEB_ADMIN_WIDGET_ROWS": "15",
+                "CONSOLE_PREVIEW": "device",
+                "TABLES": [
+                    {
+                        "id": "console_table_item",
+                        "settings": {
+                            "ID": "mxzifppuzzxotudz0oo",
+                            "TABLE": "mxzifpbyz2wzq8l55fa",
+                            "NAME": "",
+                            "COLUMNS": ""
+                        }
+                    },
+                    {
+                        "id": "console_table_item",
+                        "settings": {
+                            "ID": "mxzimc5i9940ab4r5yp",
+                            "TABLE": "mxzimbri2m2f3qo348x",
+                            "NAME": "",
+                            "COLUMNS": ""
+                        }
+                    }
+                ],
+                "CUSTOM_PAGES_REFRESH_INTERVAL": "2",
+                "CUSTOM_PAGES_JSON": "[]",
+                "CUSTOM_PAGES_EDITOR": ""
+            }
+        },
+        {
+            "id": "custom_features",
+            "settings": {
+                "ID": "mxzibgj93rddcy8xl4s",
+                "FEATURES": []
+            }
+        },
+        {
+            "id": "tibbit_20",
+            "settings": {
+                "ID": "mxzibqdkrdhkjk9oo2o",
+                "SOCKET": "2",
+                "TIBBIT": "20",
+                "PLATFORM": ""
+            }
+        },
+        {
+            "id": "tibbit_03_1",
+            "settings": {
+                "ID": "mxzicwtgvwzazg2qlss",
+                "SOCKET": "5",
+                "TIBBIT": "03_1",
+                "PLATFORM": "",
+                "NAME": "T03_1_S5",
+                "L1NAME": "door1",
+                "L2NAME": "door2"
+            }
+        },
+        {
+            "id": "tibbit_20",
+            "settings": {
+                "ID": "mxzid316oxc45wz29s8",
+                "SOCKET": "6",
+                "TIBBIT": "20",
+                "PLATFORM": ""
+            }
+        },
+        {
+            "id": "tibbit_54",
+            "settings": {
+                "ID": "mxzidf8egvdnojyunnu",
+                "SOCKET": "7",
+                "TIBBIT": "54",
+                "PLATFORM": "",
+                "NAME": "T54_S7",
+                "L1NAME": "doorsensor1",
+                "L1MODE": "1",
+                "L2NAME": "doorsensor2",
+                "L2MODE": "1",
+                "L3NAME": "T54_S7_L3",
+                "L3MODE": "0",
+                "L4NAME": "T54_S7_L4",
+                "L4MODE": "0",
+                "INTEDGE": "INT_EDGE_LOW"
+            }
+        },
+        {
+            "id": "tibbit_25",
+            "settings": {
+                "ID": "mxzidkq254evirc7e4x",
+                "SOCKET": "9",
+                "TIBBIT": "25",
+                "PLATFORM": ""
+            }
+        },
+        {
+            "id": "tibbit_18",
+            "settings": {
+                "ID": "mxzidpa95qxmvmgenfx",
+                "SOCKET": "10",
+                "TIBBIT": "18",
+                "PLATFORM": ""
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxziekwgvwqu4mgfv1o",
+                "SETTINGID": "DHCP",
+                "LINKEDSETTING": "mxziekw8fzmy3t4e2j7",
+                "FEATURE": "mxzibe16ndt3rna2d5"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxziel7ktl6gk2z0sgm",
+                "SETTINGID": "IP",
+                "LINKEDSETTING": "mxziel7dlxeieoa62i",
+                "FEATURE": "mxzibe16ndt3rna2d5"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxziell2svnkvbm1b6",
+                "SETTINGID": "NM",
+                "LINKEDSETTING": "mxzielkruteqrccixkb",
+                "FEATURE": "mxzibe16ndt3rna2d5"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzielydxlvl5otjce",
+                "SETTINGID": "GI",
+                "LINKEDSETTING": "mxziely64htipf59g4y",
+                "FEATURE": "mxzibe16ndt3rna2d5"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzig77zxgt03bzwjfp",
+                "SETTINGID": "MQTT_APP_CLIENT_ID",
+                "LINKEDSETTING": "mxzig77bnl5n7bgxm98",
+                "FEATURE": "mxzibgj9nj8vcs1uip"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzig7lz6muc9lpyeav",
+                "SETTINGID": "MQTT_NAME",
+                "LINKEDSETTING": "mxzig7lmhfrj4fht6qo",
+                "FEATURE": "mxzibgj9nj8vcs1uip"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzig83d87bg4ug24ea",
+                "SETTINGID": "MQTT_PASSWORD",
+                "LINKEDSETTING": "mxzig82sz7rh9e5epn",
+                "FEATURE": "mxzibgj9nj8vcs1uip"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzig8m6tiwamn8rqz9",
+                "SETTINGID": "MQTT_SERVER_HOST",
+                "LINKEDSETTING": "mxzig8lrh9faffbi46t",
+                "FEATURE": "mxzibgj9nj8vcs1uip"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzig9c0akwde0paki",
+                "SETTINGID": "MQTT_DESTINATION_PORT",
+                "LINKEDSETTING": "mxzig9bonko9vvd8ywk",
+                "FEATURE": "mxzibgj9nj8vcs1uip"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzigayl5eurf26p9q",
+                "SETTINGID": "MQTT_TLS",
+                "LINKEDSETTING": "mxzigay0hxashcqpmxm",
+                "FEATURE": "mxzibgj9nj8vcs1uip"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzigotg3691nxrxg4",
+                "SETTINGID": "CERTIFICATEFILE",
+                "LINKEDSETTING": "mxzigot2wlggmdbiroq",
+                "FEATURE": "mxzibgj9nj8vcs1uip"
+            }
+        },
+        {
+            "id": "linked_setting",
+            "settings": {
+                "ID": "mxzigp7mwy10v43k0m",
+                "SETTINGID": "CLIENT_CERTIFICATE_PATH",
+                "LINKEDSETTING": "mxzigp7e2vethr1sexa",
+                "FEATURE": "mxzibgj9nj8vcs1uip"
+            }
+        },
+        {
+            "id": "node_wiegand",
+            "settings": {
+                "ID": "mxzilq2mn273a7rxi7",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 165,
+                "Y": 285,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [],
+                "TIBBIT": "mxziblckw5qtwhdili",
+                "FORMAT": "hex"
+            }
+        },
+        {
+            "id": "node_table_insert",
+            "settings": {
+                "ID": "mxzink3jgxrcp2om374",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 285,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzinmu8u3eng9qjr2o",
+                            "ARGVALUE": "{{$mxzio5oyu8sm4lyqjte}}",
+                            "TARGETPARAM": "TS"
+                        }
+                    },
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzinmu8movg007i2m",
+                            "ARGVALUE": "{{$wiegand_data}}",
+                            "TARGETPARAM": "CARD"
+                        }
+                    }
+                ],
+                "TABLE": "mxzimdwxg5yc73j7ga9"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzink3ldozb1053lqn",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzilq2mn273a7rxi7",
+                "SOURCE_PORT": "data_available",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzink3jgxrcp2om374",
+                "TARGET_PORT": "tbl_add",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_datetime",
+            "settings": {
+                "ID": "mxzinuphoqfedxedlc",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 165,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzinuphthb9wbjvrjq",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzilq2mn273a7rxi7",
+                "SOURCE_PORT": "data_available",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzinuphoqfedxedlc",
+                "TARGET_PORT": "timestamp_get",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_variable_set",
+            "settings": {
+                "ID": "mxzinwzx807j2pez8eb",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 900,
+                "Y": 165,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzinwzyn0oqbkzi36r",
+                            "ARGVALUE": "{{$time_now}}",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "VARIABLE": "mxzio5oyu8sm4lyqjte"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzinwzyhetp1phu58t",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzinuphoqfedxedlc",
+                "SOURCE_PORT": "timestamp_now",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzinwzx807j2pez8eb",
+                "TARGET_PORT": "set_value",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_mqtt_pub",
+            "settings": {
+                "ID": "mxzipddjret7fhean2k",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 405,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzipddkndf8xtgu2v9",
+                            "ARGVALUE": "{{$mxzikgmn78oqq9fxj6q}}",
+                            "TARGETPARAM": "topic"
+                        }
+                    },
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzipddkhp93qwihwje",
+                            "ARGVALUE": "{{$wiegand_data}}",
+                            "TARGETPARAM": "publish_data"
+                        }
+                    },
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzipddkt4k1qr1pkwn",
+                            "ARGVALUE": "QOS_AT_MOST_ONCE",
+                            "TARGETPARAM": "qos"
+                        }
+                    },
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzipddkj8339btrxat",
+                            "ARGVALUE": "true",
+                            "TARGETPARAM": "retain"
+                        }
+                    }
+                ],
+                "PAYLOAD_BUFFER": ""
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzipddknvsfs2cbcf",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzilq2mn273a7rxi7",
+                "SOURCE_PORT": "data_available",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzipddjret7fhean2k",
+                "TARGET_PORT": "mqtt_publish",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_mqtt_sub",
+            "settings": {
+                "ID": "mxziqvcttlmdqvx3gin",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 165,
+                "Y": 570,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [],
+                "TOPIC": "mxzigh022oa6yvc32oc"
+            }
+        },
+        {
+            "id": "node_json_get_string",
+            "settings": {
+                "ID": "mxzis8so3yreusej61u",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 780,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [],
+                "JSON_STRING": "{{$data}}",
+                "KEY": "result"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzis8soeohiw0hwvrq",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxziqvcttlmdqvx3gin",
+                "SOURCE_PORT": "callback_mqtt_notif",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzis8so3yreusej61u",
+                "TARGET_PORT": "json_get_string",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_comparison",
+            "settings": {
+                "ID": "mxzisjuual1es74kevi",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 915,
+                "Y": 765,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzisjuueof2hex3nug",
+                            "ARGVALUE": "{{$json_value}}",
+                            "TARGETPARAM": "operand1"
+                        }
+                    },
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzisjuu4bwa3bdd1ot",
+                            "ARGVALUE": "=",
+                            "TARGETPARAM": "operator"
+                        }
+                    },
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzisjuu234azaiepcv",
+                            "ARGVALUE": "open",
+                            "TARGETPARAM": "operand2"
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzisjuuqjtrh8az9pg",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzis8so3yreusej61u",
+                "SOURCE_PORT": "value_output",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzisjuual1es74kevi",
+                "TARGET_PORT": "comp",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_variable_set",
+            "settings": {
+                "ID": "mxzitnumw9t5g279j1k",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 915,
+                "Y": 570,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzitnumbmro2fw7kes",
+                            "ARGVALUE": "{{$json_value}}",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "VARIABLE": "mxziunl9daj3fc3kujn"
+            }
+        },
+        {
+            "id": "node_json_get_string",
+            "settings": {
+                "ID": "mxzitrgp7aqz6rw2qzq",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 570,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [],
+                "JSON_STRING": "{{$data}}",
+                "KEY": "time"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzitrgpmb330vp141m",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxziqvcttlmdqvx3gin",
+                "SOURCE_PORT": "callback_mqtt_notif",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzitrgp7aqz6rw2qzq",
+                "TARGET_PORT": "json_get_string",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxziu1km7ithhz57piq",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzitrgp7aqz6rw2qzq",
+                "SOURCE_PORT": "value_output",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzitnumw9t5g279j1k",
+                "TARGET_PORT": "set_value",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_variable_set",
+            "settings": {
+                "ID": "mxziuw7e60dqya8viyp",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 1260,
+                "Y": 780,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxziuw7fs3xukjrtoxn",
+                            "ARGVALUE": "0",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "VARIABLE": "mxzicx0r7l10dhlamj5"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxziuw7fxnrau9u5x3",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzisjuual1es74kevi",
+                "SOURCE_PORT": "true_output",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxziuw7e60dqya8viyp",
+                "TARGET_PORT": "set_value",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_system",
+            "settings": {
+                "ID": "mxzivfmgjkvnnh4js6s",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 165,
+                "Y": -120,
+                "INPUTS": [
+                    {
+                        "id": "node_port",
+                        "settings": {
+                            "ID": "mxzivfmgpmnsqdu6wri",
+                            "NAME": "Halt",
+                            "PORTID": "sys.halt",
+                            "PARAMS": []
+                        }
+                    },
+                    {
+                        "id": "node_port",
+                        "settings": {
+                            "ID": "mxzivfmgrtfj8kpj42",
+                            "NAME": "Reboot",
+                            "PORTID": "sys.reboot",
+                            "PARAMS": []
+                        }
+                    }
+                ],
+                "OUTPUTS": [
+                    {
+                        "id": "node_port",
+                        "settings": {
+                            "ID": "mxzivfmgcd9qikiydas",
+                            "NAME": "Boot Complete",
+                            "PORTID": "boot",
+                            "PARAMS": []
+                        }
+                    },
+                    {
+                        "id": "node_port",
+                        "settings": {
+                            "ID": "mxzivfmgbsw959a2zct",
+                            "NAME": "System tick",
+                            "PORTID": "on_sys_timer",
+                            "PARAMS": []
+                        }
+                    }
+                ],
+                "GROUP": "",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_variable_set",
+            "settings": {
+                "ID": "mxzivihokcqhtrgl0dc",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": -165,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzivihomkyse6jozs",
+                            "ARGVALUE": "1",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "VARIABLE": "mxzicx0r7l10dhlamj5"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzivihozd64ilsj1r",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzivfmgjkvnnh4js6s",
+                "SOURCE_PORT": "boot",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzivihokcqhtrgl0dc",
+                "TARGET_PORT": "set_value",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_variable_set",
+            "settings": {
+                "ID": "mxzivqavs6wxf5ufgom",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": -45,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzivqavnsg53fmsv7n",
+                            "ARGVALUE": "1",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "VARIABLE": "mxzicx0s37ynr0k57wg"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzivro8w73by5cbg",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzivfmgjkvnnh4js6s",
+                "SOURCE_PORT": "boot",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzivqavs6wxf5ufgom",
+                "TARGET_PORT": "set_value",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_time_delay",
+            "settings": {
+                "ID": "mxziw8j6xy9cw8jjddf",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 1590,
+                "Y": 795,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [],
+                "DURATION": "{{$mxziunl9daj3fc3kujn}}"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxziw8j6vbipc5dw6t9",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxziuw7e60dqya8viyp",
+                "SOURCE_PORT": "variable_set_done",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxziw8j6xy9cw8jjddf",
+                "TARGET_PORT": "delay_start",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_variable_set",
+            "settings": {
+                "ID": "mxziweddb9u9p9d4j2g",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 1965,
+                "Y": 795,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxziweddgz9ofpsscuv",
+                            "ARGVALUE": "1",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "VARIABLE": "mxzicx0r7l10dhlamj5"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxziweddqnilvx15zv",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxziw8j6xy9cw8jjddf",
+                "SOURCE_PORT": "delay_elapsed",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxziweddb9u9p9d4j2g",
+                "TARGET_PORT": "set_value",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_datetime",
+            "settings": {
+                "ID": "mxziyyhu5vzt3l3p0zu",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 990,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_variable_set",
+            "settings": {
+                "ID": "mxziyyhu3tnqqkhzw84",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 915,
+                "Y": 990,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxziyyhu7sghyq6x6ix",
+                            "ARGVALUE": "{{$time_now}}",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "VARIABLE": "mxzio5oyu8sm4lyqjte"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxziyyhuvt24g69cqpr",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxziyyhu5vzt3l3p0zu",
+                "SOURCE_PORT": "timestamp_now",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxziyyhu3tnqqkhzw84",
+                "TARGET_PORT": "set_value",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_keypad",
+            "settings": {
+                "ID": "mxzj489xtrwvmo4xop",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 150,
+                "Y": 1125,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [],
+                "BUTTON": "doorsensor1_kp"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzj4ytjfsnfs5l1out",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzj489xtrwvmo4xop",
+                "SOURCE_PORT": "on_kp",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxziyyhu5vzt3l3p0zu",
+                "TARGET_PORT": "timestamp_get",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_table_insert",
+            "settings": {
+                "ID": "mxzj5lgd5m87j4zuzhf",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 1125,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzj5qv9yfucs30cxya",
+                            "ARGVALUE": "{{$mxzio5oyu8sm4lyqjte}}",
+                            "TARGETPARAM": "timestamp"
+                        }
+                    },
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzj5qv972tgeodaeqw",
+                            "ARGVALUE": "door1 closed",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "TABLE": "mxzimbri2m2f3qo348x"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzj5lgenzoiicusncn",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzj489xtrwvmo4xop",
+                "SOURCE_PORT": "on_kp",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzj5lgd5m87j4zuzhf",
+                "TARGET_PORT": "tbl_add",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_datetime",
+            "settings": {
+                "ID": "mxzj6iducuo2g80fwf",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 1290,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_variable_set",
+            "settings": {
+                "ID": "mxzj6idumgxglpdus4r",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 915,
+                "Y": 1290,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzj6idutpk8gx2kg2",
+                            "ARGVALUE": "{{$time_now}}",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "VARIABLE": "mxzio5oyu8sm4lyqjte"
+            }
+        },
+        {
+            "id": "node_table_insert",
+            "settings": {
+                "ID": "mxzj6idusazkynll0v",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 555,
+                "Y": 1425,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzj6idu2g2qweznvs8",
+                            "ARGVALUE": "{{$mxzio5oyu8sm4lyqjte}}",
+                            "TARGETPARAM": "timestamp"
+                        }
+                    },
+                    {
+                        "id": "node_argument",
+                        "settings": {
+                            "ID": "mxzj6idu7ml580ichpw",
+                            "ARGVALUE": "door1 opened",
+                            "TARGETPARAM": "value"
+                        }
+                    }
+                ],
+                "TABLE": "mxzimbri2m2f3qo348x"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzj6idud0w3kouapz5",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzj6iducuo2g80fwf",
+                "SOURCE_PORT": "timestamp_now",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzj6idumgxglpdus4r",
+                "TARGET_PORT": "set_value",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_keypad_released",
+            "settings": {
+                "ID": "mxzj6p4emivo8b2tnjh",
+                "DISPLAY_NAME": "",
+                "FEATURE": "",
+                "X": 150,
+                "Y": 1410,
+                "INPUTS": [],
+                "OUTPUTS": [],
+                "GROUP": "",
+                "ARGUMENTS": [],
+                "BUTTON": "doorsensor1_kp"
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzj6ss2ea2xfpay7x",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzj6p4emivo8b2tnjh",
+                "SOURCE_PORT": "on_kp_released",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzj6iducuo2g80fwf",
+                "TARGET_PORT": "timestamp_get",
+                "ARGUMENTS": []
+            }
+        },
+        {
+            "id": "node_link",
+            "settings": {
+                "ID": "mxzj6tg3lp5jtnesqz",
+                "SOURCE": "",
+                "SOURCE_FEATURE": "mxzj6p4emivo8b2tnjh",
+                "SOURCE_PORT": "on_kp_released",
+                "TARGET": "",
+                "TARGET_FEATURE": "mxzj6idusazkynll0v",
+                "TARGET_PORT": "tbl_add",
+                "ARGUMENTS": []
+            }
+        }
+    ]
+}
